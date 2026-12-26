@@ -1,0 +1,69 @@
+{
+  "manifest_version": 3,
+  "name": "Musicleaner for YouTube Music",
+  "version": "4.74",
+  "description": "A cleaner look for YouTube Music, with full-size covers and lyrics that follow the song.",
+  "minimum_chrome_version": "135",
+  "icons": {
+    "16": "icon-16.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://u.y.qq.com/*",
+    "https://y.gtimg.cn/*",
+    "https://qpic.y.qq.com/*",
+    "https://music-file.y.qq.com/*",
+    "https://music.163.com/*",
+    "https://*.music.126.net/*",
+    "https://*.kuwo.cn/*",
+    "https://www.melon.com/*",
+    "https://cdnimg.melon.co.kr/*",
+    "https://itunes.apple.com/*",
+    "https://music.apple.com/*",
+    "https://mvod.itunes.apple.com/*",
+    "https://*.mzstatic.com/*",
+    "https://api.deezer.com/*",
+    "https://*.dzcdn.net/*",
+    "https://*.googleusercontent.com/*",
+    "https://*.ggpht.com/*",
+    "https://docs.google.com/*"
+  ],
+  "background": {
+    "service_worker": "covers.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://music.youtube.com/*"
+      ],
+      "js": [
+        "bridge.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://music.youtube.com/*"
+      ],
+      "js": [
+        "theme.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://music.youtube.com/*"
+      ],
+      "js": [
+        "script.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

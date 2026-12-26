@@ -1,0 +1,10 @@
+{
+  "name": "musicleaner",
+  "version": "4.74.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs 4.74",
+    "test": "node src/match.test.mjs"
+  }
+}
