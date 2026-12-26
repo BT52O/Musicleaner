@@ -66,6 +66,8 @@ Musicleaner has no server, no ads and no tracking. Your settings stay in your br
 | Release dates | Deezer, Apple Music | Album title and artist |
 | The Feedback page | Google Forms | Only what you write, when you press send |
 
+The full story is in the [privacy policy](PRIVACY.md).
+
 ## How it's built
 
 Plain JavaScript and CSS, without a framework or dependencies.
